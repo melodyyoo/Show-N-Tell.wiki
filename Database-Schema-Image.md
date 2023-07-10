@@ -1,2 +1,1 @@
-
-[ShowNTell-db-schema.pdf](https://github.com/melodyyoo/Show-N-Tell/files/12008921/ShowNTell-db-schema.pdf)
+file:///Users/melodyyoo/Downloads/ShowNTell-db-schema.pdf
