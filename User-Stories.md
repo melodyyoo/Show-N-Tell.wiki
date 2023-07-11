@@ -37,3 +37,23 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
+
+## Shows
+
+### Post a show
+* As a logged in user, I want to be able to post shows that have yet to be posted.
+  * Every page will provide the option to do so in the top right hand corner:
+    *I can create and submit a new show for others to like and leave reviews on. 
+
+### Viewing a show
+* As a logged in or logged out user, I want to be able to view a selection of the most highly rated shows.
+
+  * When I'm on the /shows page:
+    * I can view a carousel of the most popular shows. I can filter the carousel to render shows based on year, rating, popularity, or genre. 
+
+* As a logged in or logged out user, I want to be able to view a specific show and its associated info.
+
+  * When I'm on the /shows/:showId page:
+    * I can view the content of the show, as well as the associated reviews left by other users. 
+    * I can also leave a review for the show on the same page. 
+
