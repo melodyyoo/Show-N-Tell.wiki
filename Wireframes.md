@@ -8,7 +8,7 @@
 ## Shows
 ![shows](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/175708ea-f629-4056-b0ec-cdce5cb60c9f)
 ## Single show
-![_showId](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/f94666eb-8ab7-4f7a-88b5-a7ec1a4895ed)
+![_showId](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/5ab6898e-f542-41f8-98e9-833ec195f478)
 ## Create show modal 
 ![Create Show Modal](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/95eb2536-e4eb-4f3d-a8e4-d85e5c007993)
 ## Edit show modal 
@@ -24,7 +24,7 @@
 ## Profile
 ![_userId](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/9d9388b4-cdb6-4e81-bf89-b59f56f976ca)
 ## User's shows
-![shows](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/abefd076-539d-40df-a32e-8fd1d8714943)
+![shows](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/3787687c-e135-4f98-9fc5-ebc1bac86912)
 ## User's reviews
 ![reviews](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/b51f77ba-d946-42bb-983a-1c46f6f554b6)
 ## User's likes
