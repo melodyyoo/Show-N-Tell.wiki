@@ -9,14 +9,14 @@
 ![shows](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/175708ea-f629-4056-b0ec-cdce5cb60c9f)
 ## Single show
 ![_showId](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/5ab6898e-f542-41f8-98e9-833ec195f478)
-## Create show modal 
-![Create Show Modal](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/95eb2536-e4eb-4f3d-a8e4-d85e5c007993)
+## Create show modal
+![Create Show Modal](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/85a12af2-a03c-4587-9b33-d32fb4697f9e)
 ## Edit show modal 
-![Edit Show Modal](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/0a6dc6de-0e9d-4c57-8342-33bbedfa1773)
+![Edit Show Modal](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/38f28b32-6deb-4157-b4e1-02c0999575c3)
 ## Delete show modal 
 ![Delete Show Modal](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/b739f275-1e51-4a7d-9bb9-78baf7edd531)
 ## Single Review
-![_revewId](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/20be440c-a9c1-41d7-b1fa-ff191dc5b502)
+![_reviewId](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/14797d4c-b7cf-4f0b-b734-ed4acecdc7f5)
 ## Edit review modal 
 ![Edit Review Modal](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/9bb92c1c-bad0-419d-938c-fd937e33ced9)
 ## Delete review modal
