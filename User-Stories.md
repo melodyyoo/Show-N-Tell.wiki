@@ -57,3 +57,52 @@
     * I can view the content of the show, as well as the associated reviews left by other users. 
     * I can also leave a review for the show on the same page. 
 
+### Updating shows
+* As a logged in user, I want to be able to edit my shows by clicking the Edit button associated with the show whenever I am on the page for that single show.  
+  * When I'm on the `/shows/:showId` page: 
+    * I can click "Edit or Delete" to make permanent changes to the show I have posted so that I can fix any errors or update information for the show. 
+
+### Deleting shows
+* As a logged in user, I want to be able to delete my posted shows by clicking the "Edit or Delete" button associated with the show whenever I am on the page for that single show. 
+  * When I'm on the `/shows/:showId` page: 
+    * I can click "Delete" on the Edit Modal that will appear first to open the delete modal that confirms the delete in the event the user wants to delete the show. 
+
+## Reviews
+
+### Post a review
+* As a logged in user, I want to be able to post reviews.
+  * Every page related to the single show (such as `/shows/:showId` or `/reviews/:reviewId`) will provide a button on the right to do so.
+    *I can post a review for that show which will appear on both pages. 
+
+### Viewing a review
+* As a logged in or logged out user, I want to be able to view reviews for a single show.
+
+  * When I'm on the `/shows/:showId`page:
+    * I can view reviews and when I click on a review it will lead me to the `/reviews/:reviewId` page where I can see the comments for that review as well. 
+
+### Updating reviews
+* As a logged in user, I want to be able to edit my reviews by clicking the "Edit your review..." button on any page that displays the single show.   
+* This will open the edit review modal which gives me the option to change my star rating or the body of my review. 
+
+### Deleting reviews
+* As a logged in user, I want to be able to delete my review by clicking the "Delete" button present in the edit review modal. This will open a confirmation modal to ensure I want to delete the review.
+
+## Profiles (3rd feature)
+
+### Viewing a profile
+* As a logged in user, I want to be able to view my profile.
+
+  * When I'm on the `/:userId` tab:
+    * I can view info about me such as my bio, how many films I've reviewed, and a list of those reviews.
+  * When I'm on the `/:userId/shows` tab: 
+    * I will have the option to view watched shows (shows I've left a review on) or shows I've posted on two different tabs.
+  * When I'm on the `/:userId/reviews` tab: 
+    * I will be able to view the reviews I've posted. 
+  * When I'm on the `/:userId/likes` tab: 
+    * I will be able to view a list of the recent shows and reviews I've liked.
+
+### Updating profile
+* As a logged in user, I want to be able to edit my profile by clicking the "Edit profile" button on the `/:userId` page.  
+* This will open the edit profile modal which gives me the option to change my bio, profile picture, or banner. 
+
+
