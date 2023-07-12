@@ -1,1 +1,1 @@
-![showntell-db-schema](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/5e3b58d4-7a28-4aa7-aa65-95196f4cf1e1)
+![ShowNTell-db-diagram](https://github.com/melodyyoo/Show-N-Tell/assets/123515203/04ee0b9b-95ce-4505-94c7-055bb9b532ad)
